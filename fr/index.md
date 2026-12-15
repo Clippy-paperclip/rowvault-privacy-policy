@@ -150,3 +150,5 @@ Tunbridge Wells, Royaume-Uni
 Si vous avez une question sur cette politique ou sur vos informations, n’hésitez pas à m’écrire.
 
 [Assistance](support/)
+
+Ceci est une traduction. Si elle diffère de la version anglaise, c’est la [version anglaise](../) qui s’applique.

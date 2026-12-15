@@ -20,6 +20,8 @@ Je krijgt meestal binnen een paar dagen antwoord.
 
 Open in de app Instellingen → Ondersteuning → Trainingsdiagnostiek, zet “Diagnostische trainingsgegevens vastleggen” aan, roei een sessie, tik daarna op “Diagnostische gegevens delen” en mail het bestand.
 
+Op een Mac vind je deze in het paneel Geavanceerd van Instellingen.
+
 Diagnostische gegevens kunnen apparaat-id’s bevatten, zoals het serienummer van de PM5, en worden verwijderd zodra het probleem is opgelost.
 
 ## Veelgestelde vragen
@@ -33,3 +35,5 @@ Diagnostische gegevens kunnen apparaat-id’s bevatten, zoals het serienummer va
 ---
 
 Row Vault is een onafhankelijke app en is niet gelieerd aan, goedgekeurd door of gesponsord door Concept2, Inc.
+
+Dit is een vertaling. Als deze afwijkt van de Engelse versie, geldt de [Engelse versie](../../support/).

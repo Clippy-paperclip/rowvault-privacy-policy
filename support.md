@@ -20,6 +20,8 @@ Replies are usually within a few days.
 
 In the app, open Settings → Support → Workout diagnostics, turn on “Record workout diagnostics”, row a session, then tap “Share diagnostics” and email the file.
 
+On Mac, these are in the Advanced pane of Settings.
+
 Diagnostics can include device identifiers such as the PM5 serial number, and are deleted once the issue is resolved.
 
 ## Common questions

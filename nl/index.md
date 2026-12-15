@@ -150,3 +150,5 @@ Tunbridge Wells, Verenigd Koninkrijk
 Heb je een vraag over dit beleid of over je gegevens, mail me dan gerust.
 
 [Ondersteuning](support/)
+
+Dit is een vertaling. Als deze afwijkt van de Engelse versie, geldt de [Engelse versie](../).

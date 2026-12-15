@@ -150,3 +150,5 @@ Tunbridge Wells, Vereinigtes Königreich
 Wenn du eine Frage zu dieser Richtlinie oder zu deinen Informationen hast, schreib mir bitte eine E-Mail.
 
 [Hilfe](support/)
+
+Dies ist eine Übersetzung. Wenn sie von der englischen Version abweicht, gilt die [englische Version](../).
