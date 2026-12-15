@@ -2,6 +2,8 @@
 title: Privacy Policy for Row Vault: PM5 Rowing
 ---
 
+English · [Nederlands](nl/) · [Français](fr/) · [Deutsch](de/)
+
 # Privacy Policy for Row Vault: PM5 Rowing
 
 **Effective date: 4 December 2026**
