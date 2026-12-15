@@ -1,0 +1,35 @@
+---
+layout: default
+title: Assistance Row Vault
+permalink: /fr/support/
+---
+
+[English](../../support/) · [Nederlands](../../nl/support/) · Français · [Deutsch](../../de/support/)
+
+# Row Vault: PM5 Rowing — Assistance
+
+## Contact
+
+Laurens van Oorschot  
+[laurensoorschot@icloud.com](mailto:laurensoorschot@icloud.com)  
+Tunbridge Wells, Royaume-Uni
+
+Les réponses arrivent généralement sous quelques jours.
+
+## Envoyer des données de diagnostic des entraînements
+
+Dans l’app, ouvrez Réglages → Assistance → Diagnostic des entraînements, activez « Enregistrer les données de diagnostic des entraînements », ramez une séance, puis touchez « Partager les données de diagnostic » et envoyez le fichier par e-mail.
+
+Les données de diagnostic peuvent contenir des identifiants d’appareil tels que le numéro de série du PM5, et sont supprimées une fois le problème résolu.
+
+## Questions fréquentes
+
+- Le **mode démo** (Réglages → Préférences → Mode démo) est un aviron simulé sans PM5.
+- La connexion au Concept2 Logbook est facultative.
+- L’enregistrement dans Santé peut être désactivé dans Réglages → Apple Health.
+
+[Politique de confidentialité](../)
+
+---
+
+Row Vault est une app indépendante, qui n’est ni affiliée à Concept2, Inc., ni approuvée ou sponsorisée par cette société.
