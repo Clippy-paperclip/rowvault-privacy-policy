@@ -20,7 +20,7 @@ Je krijgt meestal binnen een paar dagen antwoord.
 
 Open in de app Instellingen → Ondersteuning → Trainingsdiagnostiek, zet “Diagnostische trainingsgegevens vastleggen” aan, roei een sessie, tik daarna op “Diagnostische gegevens delen” en mail het bestand.
 
-Op een Mac vind je deze in het paneel Geavanceerd van Instellingen.
+Op een Mac vind je deze in het paneel Algemeen van Instellingen.
 
 Diagnostische gegevens kunnen apparaat-id’s bevatten, zoals het serienummer van de PM5, en worden verwijderd zodra het probleem is opgelost.
 

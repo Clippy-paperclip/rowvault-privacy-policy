@@ -20,7 +20,7 @@ Antworten kommen in der Regel innerhalb weniger Tage.
 
 Öffne in der App Einstellungen → Hilfe → Trainingsdiagnose, schalte „Trainingsdiagnosedaten aufzeichnen“ ein, rudere eine Einheit, tippe dann auf „Diagnosedaten teilen“ und sende die Datei per E-Mail.
 
-Auf dem Mac findest du diese im Bereich Erweitert der Einstellungen.
+Auf dem Mac findest du diese im Bereich Allgemein der Einstellungen.
 
 Diagnosedaten können Gerätekennungen wie die Seriennummer des PM5 enthalten und werden gelöscht, sobald das Problem gelöst ist.
 

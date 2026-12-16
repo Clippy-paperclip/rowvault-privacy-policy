@@ -20,7 +20,7 @@ Les réponses arrivent généralement sous quelques jours.
 
 Dans l’app, ouvrez Réglages → Assistance → Diagnostic des entraînements, activez « Enregistrer les données de diagnostic des entraînements », ramez une séance, puis touchez « Partager les données de diagnostic » et envoyez le fichier par e-mail.
 
-Sur Mac, vous les trouverez dans le volet Avancé des Réglages.
+Sur Mac, vous les trouverez dans le volet Général des Réglages.
 
 Les données de diagnostic peuvent contenir des identifiants d’appareil tels que le numéro de série du PM5, et sont supprimées une fois le problème résolu.
 
