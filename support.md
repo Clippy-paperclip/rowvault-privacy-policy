@@ -18,15 +18,15 @@ Replies are usually within a few days.
 
 ## Sending workout diagnostics
 
-In the app, open Settings → Support → Workout diagnostics, turn on “Record workout diagnostics”, row a session, then tap “Share diagnostics” and email the file.
+Workout diagnostics are recorded on your device by default and are never uploaded automatically. If you have a problem, open Settings → Support → Workout diagnostics, check that “Record workout diagnostics” is on, row a session, then tap “Share diagnostics” and email the file. You can turn recording off there at any time.
 
-On Mac, these are in the General pane of Settings.
+On Mac, these are in the Advanced pane of Settings.
 
 Diagnostics can include device identifiers such as the PM5 serial number, and are deleted once the issue is resolved.
 
 ## Common questions
 
-- **Demo Mode** (Settings → Preferences → Demo Mode) is simulated rowing without a PM5.
+- **Demo Mode** (Settings → Preferences → Demo Mode) is simulated rowing without a PM5. It does not write workouts to Apple Health and does not upload them to Concept2 Logbook.
 - Concept2 Logbook linking is optional.
 - Apple Health saving can be turned off in Settings → Apple Health.
 

@@ -62,7 +62,7 @@ HealthKit-Daten werden nur verwendet, um dir die Trainingsfunktionen der App ber
 
 ### Diagnosedaten, die du selbst an den Support sendest
 
-Die App hat eine optionale Aufzeichnung der Trainingsdiagnose, die ausgeschaltet ist, solange du sie nicht einschaltest. Solange sie eingeschaltet ist, schreibt sie ein lokales Protokoll technischer Ereignisse der App und, falls zutreffend, der Watch. Du kannst dieses Protokoll als Datei exportieren und teilen (zum Beispiel per E-Mail), wenn du Hilfe möchtest.
+Die App hat eine Aufzeichnung der Trainingsdiagnose. Bei neuen Installationen ist sie standardmäßig eingeschaltet, und du kannst sie jederzeit in den Einstellungen ausschalten. Solange sie eingeschaltet ist, schreibt sie ein Protokoll technischer Ereignisse der App und, falls zutreffend, der Watch. Dieses Protokoll bleibt auf deinem Gerät. Es wird nie automatisch hochgeladen, und ich erhalte es nicht, es sei denn, du entscheidest dich, es als Datei zu exportieren und mit mir zu teilen (zum Beispiel per E-Mail), wenn du Hilfe möchtest.
 
 Eine Diagnosedatei ist eine mit Zeitstempeln versehene Liste von Ereignissen. Sie kann Folgendes enthalten:
 
@@ -74,7 +74,7 @@ Eine Diagnosedatei ist eine mit Zeitstempeln versehene Liste von Ereignissen. Si
 - die Seriennummer des PM5-Monitors und Hardwarekennungen des Herzfrequenzgurts
 - einige Rohdaten von Monitor-/Bluetooth-Frames (CSAFE), die zur Fehlersuche verwendet werden
 
-Sie soll weder deine E-Mail-Adresse noch deinen Namen, deine Concept2 Logbook-Benutzer-ID oder OAuth-Token enthalten. Eine Datei kann jedoch mehrere Tage an Sitzungen umfassen, wenn die Aufzeichnung eingeschaltet geblieben ist, sodass sie einen detaillierten Verlauf von Trainingseinheiten und Herzfrequenzen enthalten kann.
+Sie soll weder deine E-Mail-Adresse noch deinen Namen, deine Concept2 Logbook-Benutzer-ID oder OAuth-Token enthalten. Weil die Aufzeichnung standardmäßig eingeschaltet ist, kann ein Protokoll mehrere Tage an Sitzungen umfassen, sodass es einen detaillierten Verlauf von Trainingseinheiten und Herzfrequenzen enthalten kann. Es bleibt auf deinem Gerät, es sei denn, du teilst es, und du kannst es jederzeit in der App löschen.
 
 Ich sehe eine Diagnosedatei nur, wenn du dich entscheidest, sie mir zu senden. Ich verwende sie nur, um deine Supportanfrage zu untersuchen und zu beantworten. Ich verwende sie nicht für Werbung, Analysen oder Profiling, und ich verkaufe sie nicht.
 

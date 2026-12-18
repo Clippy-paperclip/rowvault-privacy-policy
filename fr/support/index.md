@@ -18,15 +18,15 @@ Les réponses arrivent généralement sous quelques jours.
 
 ## Envoyer des données de diagnostic des entraînements
 
-Dans l’app, ouvrez Réglages → Assistance → Diagnostic des entraînements, activez « Enregistrer les données de diagnostic des entraînements », ramez une séance, puis touchez « Partager les données de diagnostic » et envoyez le fichier par e-mail.
+Les données de diagnostic des entraînements sont enregistrées sur votre appareil par défaut et ne sont jamais envoyées automatiquement. En cas de problème, ouvrez Réglages → Assistance → Diagnostic des entraînements, vérifiez que « Enregistrer les données de diagnostic des entraînements » est activé, ramez une séance, puis touchez « Partager les données de diagnostic » et envoyez le fichier par e-mail. Vous pouvez désactiver l’enregistrement à tout moment au même endroit.
 
-Sur Mac, vous les trouverez dans le volet Général des Réglages.
+Sur Mac, vous les trouverez dans le volet Avancé des Réglages.
 
 Les données de diagnostic peuvent contenir des identifiants d’appareil tels que le numéro de série du PM5, et sont supprimées une fois le problème résolu.
 
 ## Questions fréquentes
 
-- Le **mode démo** (Réglages → Préférences → Mode démo) est un aviron simulé sans PM5.
+- Le **mode démo** (Réglages → Préférences → Mode démo) est un aviron simulé sans PM5. Il n’enregistre pas les entraînements dans Santé et ne les envoie pas vers le Concept2 Logbook.
 - La connexion au Concept2 Logbook est facultative.
 - L’enregistrement dans Santé peut être désactivé dans Réglages → Apple Health.
 

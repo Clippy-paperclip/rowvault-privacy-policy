@@ -62,7 +62,7 @@ HealthKit-gegevens worden alleen gebruikt om de trainingsfuncties van de app voo
 
 ### Diagnostische gegevens die je zelf naar ondersteuning stuurt
 
-De app heeft een optionele recorder voor trainingsdiagnostiek, die uit staat tenzij je hem aanzet. Zolang hij aan staat, schrijft hij een lokaal logboek van technische gebeurtenissen van de app en, indien van toepassing, de Watch. Je kunt dat logboek als bestand exporteren en delen (bijvoorbeeld per e-mail) wanneer je hulp wilt.
+De app heeft een recorder voor trainingsdiagnostiek. Bij nieuwe installaties staat hij standaard aan, en je kunt hem op elk moment uitzetten in Instellingen. Zolang hij aan staat, schrijft hij een logboek van technische gebeurtenissen van de app en, indien van toepassing, de Watch. Dat logboek blijft op je apparaat. Het wordt nooit automatisch geüpload, en ik ontvang het niet, tenzij je ervoor kiest het als bestand te exporteren en met mij te delen (bijvoorbeeld per e-mail) wanneer je hulp wilt.
 
 Een bestand met diagnostische gegevens is een lijst van gebeurtenissen met tijdstempels. Het kan het volgende bevatten:
 
@@ -74,7 +74,7 @@ Een bestand met diagnostische gegevens is een lijst van gebeurtenissen met tijds
 - het serienummer van de PM5-monitor en hardware-id’s van de hartslagband
 - enkele ruwe monitor-/Bluetooth-framedetails (CSAFE) die voor foutopsporing worden gebruikt
 
-Het is niet de bedoeling dat het je e-mailadres, je naam, je gebruikers-id van Concept2 Logbook of OAuth-tokens bevat. Een bestand kan wel meerdere dagen aan sessies beslaan als het vastleggen aan bleef staan, dus het kan een gedetailleerde historie van trainingen en hartslagen bevatten.
+Het is niet de bedoeling dat het je e-mailadres, je naam, je gebruikers-id van Concept2 Logbook of OAuth-tokens bevat. Omdat het vastleggen standaard aanstaat, kan een logboek meerdere dagen aan sessies beslaan, dus het kan een gedetailleerde historie van trainingen en hartslagen bevatten. Het blijft op je apparaat, tenzij je het deelt, en je kunt het op elk moment in de app verwijderen.
 
 Ik zie een bestand met diagnostische gegevens alleen als je ervoor kiest het naar mij te sturen. Ik gebruik het alleen om je ondersteuningsverzoek te onderzoeken en te beantwoorden. Ik gebruik het niet voor advertenties, analytics of profilering, en ik verkoop het niet.
 
