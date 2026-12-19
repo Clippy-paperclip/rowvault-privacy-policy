@@ -56,7 +56,7 @@ HealthKit data is used only to provide the app’s training features for you, on
 
 ### Diagnostics you choose to send to support
 
-The app has an optional workout diagnostics recorder, which is off unless you turn it on. While it is on, it writes a local log of technical events from the app and, if applicable, the Watch. You can export that log as a file and share it (for example by email) when you want help.
+The app has a workout diagnostics recorder. On new installs it is on by default, and you can turn it off at any time in Settings. While it is on, it writes a log of technical events from the app and, if applicable, the Watch. That log stays on your device. It is never uploaded automatically, and I don’t receive it unless you choose to export it as a file and share it with me (for example by email) when you want help.
 
 A diagnostics file is a timestamped list of events. It can include:
 
@@ -68,7 +68,7 @@ A diagnostics file is a timestamped list of events. It can include:
 - the PM5 monitor’s serial number, and heart-rate belt hardware identifiers
 - some raw monitor/Bluetooth (CSAFE) frame details used for debugging
 
-It is not meant to include your email address, your name, your Concept2 Logbook user id, or OAuth tokens. A file can still cover several days of sessions if recording was left on, so it may contain a detailed history of workouts and heart rates.
+It is not meant to include your email address, your name, your Concept2 Logbook user id, or OAuth tokens. Because recording is on by default, a log can cover several days of sessions, so it may contain a detailed history of workouts and heart rates. It stays on your device unless you share it, and you can delete it in the app at any time.
 
 I only see a diagnostics file if you choose to send it to me. I use it only to investigate and reply to your support request. I don’t use it for advertising, analytics or profiling, and I don’t sell it.
 

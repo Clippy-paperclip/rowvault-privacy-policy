@@ -18,7 +18,7 @@ Antworten kommen in der Regel innerhalb weniger Tage.
 
 ## Trainingsdiagnosedaten senden
 
-Öffne in der App Einstellungen → Hilfe → Trainingsdiagnose, schalte „Trainingsdiagnosedaten aufzeichnen“ ein, rudere eine Einheit, tippe dann auf „Diagnosedaten teilen“ und sende die Datei per E-Mail.
+Trainingsdiagnosedaten werden standardmäßig auf deinem Gerät aufgezeichnet und nie automatisch hochgeladen. Wenn du ein Problem hast, öffne Einstellungen → Hilfe → Trainingsdiagnose, prüfe, ob „Trainingsdiagnosedaten aufzeichnen“ eingeschaltet ist, rudere eine Einheit, tippe dann auf „Diagnosedaten teilen“ und sende die Datei per E-Mail. Dort kannst du die Aufzeichnung jederzeit ausschalten.
 
 Auf dem Mac findest du diese im Bereich Erweitert der Einstellungen.
 
@@ -26,7 +26,7 @@ Diagnosedaten können Gerätekennungen wie die Seriennummer des PM5 enthalten un
 
 ## Häufige Fragen
 
-- Der **Demo-Modus** (Einstellungen → Einstellungen → Demo-Modus) ist simuliertes Rudern ohne PM5.
+- Der **Demo-Modus** (Einstellungen → Voreinstellungen → Demo-Modus) ist simuliertes Rudern ohne PM5. Er schreibt keine Trainingseinheiten in Apple Health und lädt sie nicht in das Concept2 Logbook hoch.
 - Die Verknüpfung mit dem Concept2 Logbook ist optional.
 - Das Speichern in Apple Health kann unter Einstellungen → Apple Health ausgeschaltet werden.
 

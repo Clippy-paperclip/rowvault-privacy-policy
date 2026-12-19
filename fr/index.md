@@ -62,7 +62,7 @@ Les données HealthKit sont utilisées uniquement pour vous fournir les fonction
 
 ### Données de diagnostic que vous choisissez d’envoyer à l’assistance
 
-L’app dispose d’un enregistreur facultatif de diagnostic des entraînements, qui est désactivé tant que vous ne l’activez pas. Lorsqu’il est activé, il écrit un journal local des événements techniques de l’app et, le cas échéant, de la Watch. Vous pouvez exporter ce journal sous forme de fichier et le partager (par exemple par e-mail) lorsque vous souhaitez obtenir de l’aide.
+L’app dispose d’un enregistreur de diagnostic des entraînements. Sur les nouvelles installations, il est activé par défaut, et vous pouvez le désactiver à tout moment dans Réglages. Lorsqu’il est activé, il écrit un journal des événements techniques de l’app et, le cas échéant, de la Watch. Ce journal reste sur votre appareil. Il n’est jamais envoyé automatiquement, et je ne le reçois que si vous choisissez de l’exporter sous forme de fichier et de le partager avec moi (par exemple par e-mail) lorsque vous souhaitez obtenir de l’aide.
 
 Un fichier de diagnostic est une liste d’événements horodatés. Il peut contenir :
 
@@ -74,7 +74,7 @@ Un fichier de diagnostic est une liste d’événements horodatés. Il peut cont
 - le numéro de série du moniteur PM5 et les identifiants matériels de la ceinture de fréquence cardiaque
 - certains détails bruts des trames moniteur/Bluetooth (CSAFE) utilisés pour le débogage
 
-Il n’est pas censé contenir votre adresse e-mail, votre nom, votre identifiant utilisateur Concept2 Logbook ni les jetons OAuth. Un fichier peut toutefois couvrir plusieurs jours de sessions si l’enregistrement est resté activé ; il peut donc contenir un historique détaillé des entraînements et des fréquences cardiaques.
+Il n’est pas censé contenir votre adresse e-mail, votre nom, votre identifiant utilisateur Concept2 Logbook ni les jetons OAuth. Comme l’enregistrement est activé par défaut, un journal peut couvrir plusieurs jours de sessions ; il peut donc contenir un historique détaillé des entraînements et des fréquences cardiaques. Il reste sur votre appareil, sauf si vous le partagez, et vous pouvez le supprimer dans l’app à tout moment.
 
 Je ne vois un fichier de diagnostic que si vous choisissez de me l’envoyer. Je l’utilise uniquement pour examiner votre demande d’assistance et y répondre. Je ne l’utilise pas à des fins de publicité, d’analyse ou de profilage, et je ne le vends pas.
 
