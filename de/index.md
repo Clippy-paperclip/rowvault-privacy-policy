@@ -6,7 +6,7 @@ title: Datenschutzrichtlinie für Row Vault: PM5 Rowing
 
 # Datenschutzrichtlinie für Row Vault: PM5 Rowing
 
-**Gültig ab: 4. Dezember 2026**
+**Gültig ab: 19. Dezember 2026**
 
 Dies ist die Datenschutzrichtlinie für **Row Vault: PM5 Rowing** („Row Vault“, „die App“), eine App für Rudertraining und -analyse mit dem Concept2 PM5 für Apple-Geräte.
 

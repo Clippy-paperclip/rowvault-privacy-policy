@@ -6,7 +6,7 @@ title: Politique de confidentialité de Row Vault: PM5 Rowing
 
 # Politique de confidentialité de Row Vault: PM5 Rowing
 
-**Date d’entrée en vigueur : 4 décembre 2026**
+**Date d’entrée en vigueur : 19 décembre 2026**
 
 Ceci est la politique de confidentialité de **Row Vault: PM5 Rowing** (« Row Vault », « l’app »), une app d’entraînement et d’analyse d’aviron pour le Concept2 PM5, destinée aux appareils Apple.
 

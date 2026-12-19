@@ -1,6 +1,6 @@
 # Privacy Policy for Row Vault: PM5 Rowing
 
-**Effective date: 4 December 2026**
+**Effective date: 19 December 2026**
 
 This is the privacy policy for **Row Vault: PM5 Rowing** (“Row Vault”, “the app”), a Concept2 PM5 rowing training and analytics app for Apple devices.
 

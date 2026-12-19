@@ -6,7 +6,7 @@ title: Privacybeleid voor Row Vault: PM5 Rowing
 
 # Privacybeleid voor Row Vault: PM5 Rowing
 
-**Ingangsdatum: 4 december 2026**
+**Ingangsdatum: 19 december 2026**
 
 Dit is het privacybeleid voor **Row Vault: PM5 Rowing** (“Row Vault”, “de app”), een app voor roeitraining en -analyse met de Concept2 PM5, voor Apple-apparaten.
 
