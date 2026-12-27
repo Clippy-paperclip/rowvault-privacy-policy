@@ -1,5 +1,8 @@
 ---
-title: Datenschutzrichtlinie für Row Vault: PM5 Rowing
+lang: de
+locale: de_DE
+title: "Datenschutzrichtlinie für Row Vault: PM5 Rowing"
+description: "Datenschutzrichtlinie für Row Vault: PM5 Rowing — wie die App mit Concept2 PM5-Trainingsdaten, iCloud, Apple Health, dem Concept2 Logbook und Diagnosedaten umgeht."
 ---
 
 [English](../) · [Nederlands](../nl/) · [Français](../fr/) · Deutsch
@@ -34,7 +37,7 @@ Ich erhalte diese Daten nicht automatisch. Sie bleiben auf deinem Gerät, es sei
 
 ### Concept2 Logbook (optional)
 
-Du kannst dein eigenes Concept2 Logbook-Konto verbinden und Trainingseinheiten aus Row Vault dorthin hochladen. Das ist optional. Du musst das Logbook nicht verwenden, um die App zu nutzen, auch wenn es sehr empfohlen wird, wenn du das Beste aus Row Vault herausholen möchtest.
+Du kannst dein eigenes Concept2 Logbook-Konto verbinden und Trainingseinheiten aus Row Vault dorthin hochladen. Das ist optional. Du musst das Logbook nicht verwenden, um die App zu nutzen, es ist aber sehr zu empfehlen, wenn du das Beste aus Row Vault herausholen möchtest.
 
 Wenn du dich für eine Verbindung entscheidest, leitet dich die App zur Anmeldung an Concept2 weiter (OAuth). Du erteilst der App die Berechtigung, dein Logbook-Profil zu lesen und Trainingseinheiten hinzuzufügen oder zu aktualisieren (`user:read` und `results:write`). Die App speichert die Zugriffs- und Aktualisierungstoken, die sie benötigt, im Schlüsselbund (Keychain) auf deinem Gerät, nicht auf einem Server von mir. Ich kann weder diese Token noch dein Logbook sehen.
 
@@ -44,7 +47,7 @@ Diese Informationen gehen an Concept2, nicht an mich. Ab diesem Zeitpunkt ist Co
 
 [https://www.concept2.com/privacy](https://www.concept2.com/privacy)
 
-Du kannst das Logbook jederzeit in der App trennen. Dadurch werden Trainingseinheiten, die sich bereits in deinem Logbook befinden, nicht automatisch gelöscht; diese müsstest du in deinem Concept2-Konto verwalten.
+Du kannst die Verknüpfung mit dem Logbook jederzeit in der App aufheben. Dadurch werden Trainingseinheiten, die sich bereits in deinem Logbook befinden, nicht automatisch gelöscht; diese müsstest du in deinem Concept2-Konto verwalten.
 
 ### Apple Watch, iPhone und iPad (über deine iCloud)
 
@@ -62,7 +65,7 @@ HealthKit-Daten werden nur verwendet, um dir die Trainingsfunktionen der App ber
 
 ### Diagnosedaten, die du selbst an den Support sendest
 
-Die App hat eine Aufzeichnung der Trainingsdiagnose. Bei neuen Installationen ist sie standardmäßig eingeschaltet, und du kannst sie jederzeit in den Einstellungen ausschalten. Solange sie eingeschaltet ist, schreibt sie ein Protokoll technischer Ereignisse der App und, falls zutreffend, der Watch. Dieses Protokoll bleibt auf deinem Gerät. Es wird nie automatisch hochgeladen, und ich erhalte es nicht, es sei denn, du entscheidest dich, es als Datei zu exportieren und mit mir zu teilen (zum Beispiel per E-Mail), wenn du Hilfe möchtest.
+Die App kann Trainingsdiagnosedaten aufzeichnen. Bei neuen Installationen ist die Aufzeichnung standardmäßig eingeschaltet, und du kannst sie jederzeit in den Einstellungen ausschalten. Solange sie eingeschaltet ist, schreibt die App ein Protokoll technischer Ereignisse der App und, falls zutreffend, der Watch. Dieses Protokoll bleibt auf deinem Gerät. Es wird nie automatisch hochgeladen, und ich erhalte es nicht, es sei denn, du entscheidest dich, es als Datei zu exportieren und mit mir zu teilen (zum Beispiel per E-Mail), wenn du Hilfe möchtest.
 
 Eine Diagnosedatei ist eine mit Zeitstempeln versehene Liste von Ereignissen. Sie kann Folgendes enthalten:
 
@@ -105,7 +108,7 @@ Ich treffe keine automatisierten Entscheidungen über dich und gebe Support-E-Ma
 
 ## Wie lange Informationen aufbewahrt werden
 
-- **Auf deinen Geräten:** Das bestimmst du. Wenn du die App löschst, werden die Daten entfernt, die die App lokal gespeichert hat, es sei denn, du hast sie auch woanders gesichert (zum Beispiel in Health, iCloud oder im Logbook). Du kannst auch ein gespeichertes Diagnoseprotokoll in der App löschen.
+- **Auf deinen Geräten:** Das bestimmst du. Wenn du die App löschst, werden die Daten entfernt, die die App lokal gespeichert hat, es sei denn, du hast sie auch woanders gesichert (zum Beispiel in Apple Health, iCloud oder im Logbook). Du kannst auch ein gespeichertes Diagnoseprotokoll in der App löschen.
 - **Deine iCloud und dein Concept2 Logbook:** werden gemäß den eigenen Richtlinien von Apple und Concept2 und deinen Einstellungen aufbewahrt, nicht meinen.
 - **Diagnosedaten und Support-E-Mails, die du mir sendest:** werden gelöscht, sobald das Problem gelöst ist.
 

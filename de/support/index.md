@@ -1,6 +1,9 @@
 ---
 layout: default
-title: Row Vault Hilfe
+lang: de
+locale: de_DE
+title: "Row Vault Hilfe"
+description: "Hilfe für Row Vault: PM5 Rowing — Kontakt, Trainingsdiagnosedaten senden und häufige Fragen."
 permalink: /de/support/
 ---
 
@@ -18,9 +21,9 @@ Antworten kommen in der Regel innerhalb weniger Tage.
 
 ## Trainingsdiagnosedaten senden
 
-Trainingsdiagnosedaten werden standardmäßig auf deinem Gerät aufgezeichnet und nie automatisch hochgeladen. Wenn du ein Problem hast, öffne Einstellungen → Hilfe → Trainingsdiagnose, prüfe, ob „Trainingsdiagnosedaten aufzeichnen“ eingeschaltet ist, rudere eine Einheit, tippe dann auf „Diagnosedaten teilen“ und sende die Datei per E-Mail. Dort kannst du die Aufzeichnung jederzeit ausschalten.
+Trainingsdiagnosedaten werden standardmäßig auf deinem Gerät aufgezeichnet und nie automatisch hochgeladen. Wenn du ein Problem hast, öffne Einstellungen → Hilfe → Trainingsdiagnose, prüfe, ob „Trainingsdiagnosedaten aufzeichnen“ eingeschaltet ist, rudere eine Einheit, tippe dann auf „Diagnosedaten teilen“ (auf dem Mac: „Teilen…“) und sende die Datei per E-Mail. Dort kannst du die Aufzeichnung jederzeit ausschalten.
 
-Auf dem Mac findest du diese im Bereich Erweitert der Einstellungen.
+Auf dem Mac findest du diese im Bereich Hilfe der Einstellungen.
 
 Diagnosedaten können Gerätekennungen wie die Seriennummer des PM5 enthalten und werden gelöscht, sobald das Problem gelöst ist.
 

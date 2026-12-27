@@ -1,5 +1,7 @@
 title: "Row Vault: PM5 Rowing"
 description: "Privacy policy and support for Row Vault: PM5 Rowing"
+lang: en-GB
+locale: en_GB
 theme: jekyll-theme-primer
 defaults:
   - scope:

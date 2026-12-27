@@ -1,5 +1,8 @@
 ---
-title: Privacy Policy for Row Vault: PM5 Rowing
+lang: en-GB
+locale: en_GB
+title: "Privacy Policy for Row Vault: PM5 Rowing"
+description: "Privacy policy for Row Vault: PM5 Rowing — how the app handles Concept2 PM5 workout data, iCloud, Apple Health, Concept2 Logbook, and diagnostics."
 ---
 
 English · [Nederlands](nl/) · [Français](fr/) · [Deutsch](de/)

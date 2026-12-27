@@ -1,16 +1,19 @@
 ---
-title: Politique de confidentialité de Row Vault: PM5 Rowing
+lang: fr
+locale: fr_FR
+title: "Politique de confidentialité de Row Vault: PM5 Rowing"
+description: "Politique de confidentialité de Row Vault: PM5 Rowing — comment l’app traite les données Concept2 PM5, iCloud, Santé, le Concept2 Logbook et le diagnostic."
 ---
 
 [English](../) · [Nederlands](../nl/) · Français · [Deutsch](../de/)
 
 # Politique de confidentialité de Row Vault: PM5 Rowing
 
-**Date d’entrée en vigueur : 19 décembre 2026**
+**Date d’entrée en vigueur : 19 décembre 2026**
 
-Ceci est la politique de confidentialité de **Row Vault: PM5 Rowing** (« Row Vault », « l’app »), une app d’entraînement et d’analyse d’aviron pour le Concept2 PM5, destinée aux appareils Apple.
+Ceci est la politique de confidentialité de **Row Vault: PM5 Rowing** (« Row Vault », « l’app »), une app d’entraînement et d’analyse d’aviron pour le Concept2 PM5, destinée aux appareils Apple.
 
-Je suis Laurens van Oorschot, développeur indépendant basé à Tunbridge Wells, au Royaume-Uni. J’ai créé Row Vault et je suis la personne responsable (le « responsable du traitement ») de toutes les données personnelles que je traite en lien avec l’app.
+Je suis Laurens van Oorschot, développeur indépendant basé à Tunbridge Wells, au Royaume-Uni. J’ai créé Row Vault et je suis la personne responsable (le « responsable du traitement ») de toutes les données personnelles que je traite en lien avec l’app.
 
 Cette politique explique ce que l’app fait de vos informations, ce que je peux voir et ce que je ne peux pas voir, ainsi que vos droits en vertu du UK GDPR. Si quelque chose n’est pas clair, écrivez-moi à **laurensoorschot@icloud.com**.
 
@@ -36,15 +39,15 @@ Je ne reçois pas ces données automatiquement. Elles restent sur votre appareil
 
 Vous pouvez connecter votre propre compte Concept2 Logbook et y envoyer des entraînements depuis Row Vault. C’est facultatif. Vous n’avez pas besoin d’utiliser le Logbook pour utiliser l’app, même si c’est fortement recommandé si vous voulez tirer le meilleur parti de Row Vault.
 
-Si vous choisissez de vous connecter, l’app vous redirige vers Concept2 pour la connexion (OAuth). Vous autorisez l’app à lire votre profil Logbook et à ajouter ou mettre à jour des entraînements (`user:read` et `results:write`). L’app conserve les jetons d’accès et d’actualisation dont elle a besoin dans le trousseau (Keychain) de votre appareil, et non sur un serveur qui m’appartiendrait. Je ne peux voir ni ces jetons ni votre Logbook.
+Si vous choisissez d’associer votre compte, l’app vous redirige vers Concept2 pour la connexion (OAuth). Vous autorisez l’app à lire votre profil Logbook et à ajouter ou mettre à jour des entraînements (`user:read` et `results:write`). L’app conserve les jetons d’accès et d’actualisation dont elle a besoin dans le trousseau (Keychain) de votre appareil, et non sur un serveur qui m’appartiendrait. Je ne peux voir ni ces jetons ni votre Logbook.
 
-Lorsque vous envoyez un entraînement, Concept2 reçoit les détails de l’entraînement (par exemple la date, la distance, le temps, les splits, les données de coups, les calories et la fréquence cardiaque si elle a été enregistrée), ainsi que certaines métadonnées techniques comme le type d’app et d’appareil, le firmware du PM5, le numéro de série du moniteur et, le cas échéant, une description de la ceinture de fréquence cardiaque. L’app lit aussi votre profil Logbook afin de pouvoir indiquer que vous êtes connecté (votre identifiant utilisateur Logbook, votre nom ou nom d’utilisateur, et des informations de compte similaires).
+Lorsque vous envoyez un entraînement, Concept2 reçoit les détails de l’entraînement (par exemple la date, la distance, le temps, les temps de passage, les données de coups, les calories et la fréquence cardiaque si elle a été enregistrée), ainsi que certaines métadonnées techniques comme le type d’app et d’appareil, le firmware du PM5, le numéro de série du moniteur et, le cas échéant, une description de la ceinture de fréquence cardiaque. L’app lit aussi votre profil Logbook afin de pouvoir indiquer que vous êtes connecté (votre identifiant utilisateur Logbook, votre nom ou nom d’utilisateur, et des informations de compte similaires).
 
-Ces informations sont envoyées à Concept2, pas à moi. À partir de ce moment, Concept2 en est responsable selon sa propre politique de confidentialité :
+Ces informations sont envoyées à Concept2, pas à moi. À partir de ce moment, Concept2 en est responsable selon sa propre politique de confidentialité :
 
 [https://www.concept2.com/privacy](https://www.concept2.com/privacy)
 
-Vous pouvez déconnecter le Logbook dans l’app à tout moment. Cela ne supprimera pas automatiquement les entraînements déjà présents dans votre Logbook ; vous devrez les gérer dans votre compte Concept2.
+Vous pouvez déconnecter le Logbook dans l’app à tout moment. Cela ne supprimera pas automatiquement les entraînements déjà présents dans votre Logbook ; vous devrez les gérer dans votre compte Concept2.
 
 ### Apple Watch, iPhone et iPad (via votre iCloud)
 
@@ -64,17 +67,17 @@ Les données HealthKit sont utilisées uniquement pour vous fournir les fonction
 
 L’app dispose d’un enregistreur de diagnostic des entraînements. Sur les nouvelles installations, il est activé par défaut, et vous pouvez le désactiver à tout moment dans Réglages. Lorsqu’il est activé, il écrit un journal des événements techniques de l’app et, le cas échéant, de la Watch. Ce journal reste sur votre appareil. Il n’est jamais envoyé automatiquement, et je ne le reçois que si vous choisissez de l’exporter sous forme de fichier et de le partager avec moi (par exemple par e-mail) lorsque vous souhaitez obtenir de l’aide.
 
-Un fichier de diagnostic est une liste d’événements horodatés. Il peut contenir :
+Un fichier de diagnostic est une liste d’événements horodatés. Il peut contenir :
 
 - la version de l’app et du système d’exploitation
 - des événements techniques concernant le Bluetooth du PM5, la connectivité de la Watch et le relais iCloud
 - des mesures d’entraînement comme la distance, l’allure, la cadence, les watts et le nombre de coups
 - des valeurs de fréquence cardiaque et la source de la fréquence cardiaque (Watch, HealthKit, ceinture pectorale ou similaire)
-- des identifiants de session et d’entraînement (identifiants internes, pas votre nom)
+- des identifiants de séance et d’entraînement (identifiants internes, pas votre nom)
 - le numéro de série du moniteur PM5 et les identifiants matériels de la ceinture de fréquence cardiaque
 - certains détails bruts des trames moniteur/Bluetooth (CSAFE) utilisés pour le débogage
 
-Il n’est pas censé contenir votre adresse e-mail, votre nom, votre identifiant utilisateur Concept2 Logbook ni les jetons OAuth. Comme l’enregistrement est activé par défaut, un journal peut couvrir plusieurs jours de sessions ; il peut donc contenir un historique détaillé des entraînements et des fréquences cardiaques. Il reste sur votre appareil, sauf si vous le partagez, et vous pouvez le supprimer dans l’app à tout moment.
+Il n’est pas censé contenir votre adresse e-mail, votre nom, votre identifiant utilisateur Concept2 Logbook ni les jetons OAuth. Comme l’enregistrement est activé par défaut, un journal peut couvrir plusieurs jours de séances ; il peut donc contenir un historique détaillé des entraînements et des fréquences cardiaques. Il reste sur votre appareil, sauf si vous le partagez, et vous pouvez le supprimer dans l’app à tout moment.
 
 Je ne vois un fichier de diagnostic que si vous choisissez de me l’envoyer. Je l’utilise uniquement pour examiner votre demande d’assistance et y répondre. Je ne l’utilise pas à des fins de publicité, d’analyse ou de profilage, et je ne le vends pas.
 
@@ -105,15 +108,15 @@ Je ne prends pas de décisions automatisées vous concernant, et je ne partage p
 
 ## Durée de conservation des informations
 
-- **Sur vos appareils :** c’est vous qui décidez. La suppression de l’app supprimera les données que l’app a stockées localement, sauf si vous les avez aussi enregistrées ailleurs (par exemple dans Santé, iCloud ou le Logbook). Vous pouvez aussi supprimer un journal de diagnostic enregistré dans l’app.
-- **Votre iCloud et votre Concept2 Logbook :** conservés selon les politiques propres à Apple et à Concept2 et selon vos réglages, pas les miens.
-- **Données de diagnostic et e-mails d’assistance que vous m’envoyez :** supprimés une fois le problème résolu.
+- **Sur vos appareils :** c’est vous qui décidez. La suppression de l’app supprimera les données que l’app a stockées localement, sauf si vous les avez aussi enregistrées ailleurs (par exemple dans Santé, iCloud ou le Logbook). Vous pouvez aussi supprimer un journal de diagnostic enregistré dans l’app.
+- **Votre iCloud et votre Concept2 Logbook :** conservés selon les politiques propres à Apple et à Concept2 et selon vos réglages, pas les miens.
+- **Données de diagnostic et e-mails d’assistance que vous m’envoyez :** supprimés une fois le problème résolu.
 
 ---
 
 ## Vos droits (UK GDPR)
 
-Si je détiens des données personnelles que vous m’avez envoyées, vous pouvez demander à :
+Si je détiens des données personnelles que vous m’avez envoyées, vous pouvez demander à :
 
 - y accéder
 - les corriger

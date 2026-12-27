@@ -1,6 +1,9 @@
 ---
 layout: default
-title: Row Vault Support
+lang: en-GB
+locale: en_GB
+title: "Row Vault Support"
+description: "Support for Row Vault: PM5 Rowing — contact details, sending workout diagnostics, and common questions."
 permalink: /support/
 ---
 
@@ -18,9 +21,9 @@ Replies are usually within a few days.
 
 ## Sending workout diagnostics
 
-Workout diagnostics are recorded on your device by default and are never uploaded automatically. If you have a problem, open Settings → Support → Workout diagnostics, check that “Record workout diagnostics” is on, row a session, then tap “Share diagnostics” and email the file. You can turn recording off there at any time.
+Workout diagnostics are recorded on your device by default and are never uploaded automatically. If you have a problem, open Settings → Support → Workout diagnostics, check that “Record workout diagnostics” is on, row a session, then tap “Share Diagnostics” (on Mac: “Share…”) and email the file. You can turn recording off there at any time.
 
-On Mac, these are in the Advanced pane of Settings.
+On Mac, these are in the Support pane of Settings.
 
 Diagnostics can include device identifiers such as the PM5 serial number, and are deleted once the issue is resolved.
 

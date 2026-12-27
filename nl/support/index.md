@@ -1,6 +1,9 @@
 ---
 layout: default
-title: Ondersteuning voor Row Vault
+lang: nl
+locale: nl_NL
+title: "Ondersteuning voor Row Vault"
+description: "Ondersteuning voor Row Vault: PM5 Rowing — contactgegevens, trainingsdiagnostiek versturen en veelgestelde vragen."
 permalink: /nl/support/
 ---
 
@@ -18,17 +21,17 @@ Je krijgt meestal binnen een paar dagen antwoord.
 
 ## Diagnostische trainingsgegevens versturen
 
-Trainingsdiagnostiek wordt standaard op je apparaat vastgelegd en wordt nooit automatisch geüpload. Heb je een probleem? Open Instellingen → Ondersteuning → Trainingsdiagnostiek, controleer of “Diagnostische trainingsgegevens vastleggen” aanstaat, roei een sessie, tik daarna op “Diagnostische gegevens delen” en mail het bestand. Je kunt het vastleggen daar altijd uitzetten.
+Trainingsdiagnostiek wordt standaard op je apparaat vastgelegd en wordt nooit automatisch geüpload. Heb je een probleem? Open Instellingen → Ondersteuning → Trainingsdiagnostiek, controleer of “Diagnostische trainingsgegevens vastleggen” aanstaat, roei een training, tik daarna op “Diagnostische gegevens delen” (op een Mac: “Delen…”) en mail het bestand. Daar kun je het vastleggen ook op elk moment uitzetten.
 
-Op een Mac vind je deze in het paneel Geavanceerd van Instellingen.
+Op een Mac vind je deze in het paneel Ondersteuning van Instellingen.
 
 Diagnostische gegevens kunnen apparaat-id’s bevatten, zoals het serienummer van de PM5, en worden verwijderd zodra het probleem is opgelost.
 
 ## Veelgestelde vragen
 
-- **Demomodus** (Instellingen → Voorkeuren → Demomodus) is gesimuleerd roeien zonder PM5. Demomodus schrijft geen trainingen naar Apple Gezondheid en uploadt geen trainingen naar Concept2 Logbook.
-- Koppelen met Concept2 Logbook is optioneel.
-- Opslaan in Apple Gezondheid kun je uitzetten via Instellingen → Apple Health.
+- **Demomodus** (Instellingen → Voorkeuren → Demomodus) is gesimuleerd roeien zonder PM5. Demomodus schrijft geen trainingen naar Apple Gezondheid en uploadt geen trainingen naar het Concept2-logboek.
+- Koppelen met het Concept2-logboek is optioneel.
+- Opslaan in Apple Gezondheid kun je uitzetten via Instellingen → Apple Gezondheid.
 
 [Privacybeleid](../)
 
